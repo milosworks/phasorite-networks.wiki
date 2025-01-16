@@ -74,7 +74,7 @@ Once you have gathered the necessary resources, you can craft the main component
   - Manage players connected to your network.
 
 ## Additional Resources
-- For detailed crafting recipes and visuals, visit the official wiki or join the [[Discord community](https://discord.gg/dVPqq2U4xy)](https://discord.gg/dVPqq2U4xy).
-- Download the mod from [[Modrinth](https://modrinth.com/mod/phasorite-networks)](https://modrinth.com/mod/phasorite-networks) or [[CurseForge](https://www.curseforge.com/minecraft/mc-mods/phasorite-networks)](https://www.curseforge.com/minecraft/mc-mods/phasorite-networks).
+- For detailed crafting recipes and visuals, visit the official wiki or join the [Discord community](https://discord.gg/dVPqq2U4xy).
+- Download the mod from [Modrinth](https://modrinth.com/mod/phasorite-networks) or [CurseForge](https://www.curseforge.com/minecraft/mc-mods/phasorite-networks).
 
 ---
