@@ -8,8 +8,18 @@ Before you begin crafting components, you need to gather essential resources:
 ### Budding Phasorite
 - **How to Obtain**:
   - Use a **Phasorite Seed** on a Budding Amethyst block to convert it into a Budding Phasorite.
+
+<div align="center">
+  <img height="128" src="https://i.imgur.com/apafoOA.png">
+  <img height="128" src="https://i.imgur.com/3VhnoyF.png">
+</div>
+
 - **Purpose**:
   - Budding Phasorite produces **Phasorite Clusters** and **Charged Phasorite Clusters**.
+
+<div align="center">
+  <img height="256" src="https://i.imgur.com/4rAG8M5.png">
+</div>
 
 ### Phasorite Clusters and Buds
 - **Types**:
@@ -19,13 +29,28 @@ Before you begin crafting components, you need to gather essential resources:
   - Phasorite Clusters yield **Phasorite Crystals**.
   - Charged Phasorite Clusters yield **Charged Phasorite Crystals** (requires direct sunlight to grow).
 
+<div align="center">
+  <img height="128" src="https://i.imgur.com/2jRlzvs.png">
+</div>
+
 ### Other Essential Materials
 - **Phasorite Dust**:
   - Obtainable by smelting/blasting Phasorite Crystals or breaking buds.
 - **Phasorite Core**:
   - Needed for crafting all components.
+
+<div align="center">
+  <img height="128" src="https://i.imgur.com/BWqW1Lj.png">
+  <img height="128" src="https://i.imgur.com/N52GcJZ.png">
+</div>
+
 - **Phasorite Lens**:
   - Required for component crafting.
+
+<div align="center">
+  <img height="128" src="https://i.imgur.com/3xDPYsR.png">
+  <img height="128" src="https://i.imgur.com/Zp6OU2F.png">
+</div>
 
 ## Step 2: Crafting Components
 Once you have gathered the necessary resources, you can craft the main components of the network.
@@ -36,11 +61,21 @@ Once you have gathered the necessary resources, you can craft the main component
 - **Crafting Recipe**:
   - Requires **Phasorite Core** and **Phasorite Lens**.
 
+<div align="center">
+    <img height="256" src="https://i.imgur.com/lSL0ff8.png">
+    <img height="128" src="https://i.imgur.com/df8TAbU.png">
+</div>
+
 ### Phasorite Exporter
 - **Function**:
   - Exports the energy received from the importers to connected devices.
 - **Crafting Recipe**:
   - Similar to the Importer, it uses **Phasorite Core** and **Phasorite Lens**.
+
+<div align="center">
+    <img height="256" src="https://i.imgur.com/T37rarI.png">
+    <img height="128" src="https://i.imgur.com/wx7ySAP.png">
+</div>
 
 ## Step 3: Setting Up a Network
 
